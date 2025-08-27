@@ -1,0 +1,3110 @@
+{
+  "frames" : {
+    "torsoattack_deg_000 #attack 1.aseprite" : {
+      "frame" : {
+        "x" : 2,
+        "y" : 2,
+        "w" : 47,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.20567375886524822,
+        "y" : 0.90625
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 47,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 47,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsoattack_deg_022 #attack 1.aseprite" : {
+      "frame" : {
+        "x" : 2,
+        "y" : 36,
+        "w" : 45,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 45,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 45,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsoattack_deg_045 #attack 1.aseprite" : {
+      "frame" : {
+        "x" : 215,
+        "y" : 41,
+        "w" : 38,
+        "h" : 31
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 38,
+        "h" : 31
+      },
+      "sourceSize" : {
+        "w" : 38,
+        "h" : 31
+      },
+      "duration" : 100
+    },
+    "torsoattack_deg_067 #attack 1.aseprite" : {
+      "frame" : {
+        "x" : 36,
+        "y" : 253,
+        "w" : 28,
+        "h" : 34
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 28,
+        "h" : 34
+      },
+      "sourceSize" : {
+        "w" : 28,
+        "h" : 34
+      },
+      "duration" : 100
+    },
+    "torsoattack_deg_090 #attack 1.aseprite" : {
+      "frame" : {
+        "x" : 2,
+        "y" : 387,
+        "w" : 21,
+        "h" : 36
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 21,
+        "h" : 36
+      },
+      "sourceSize" : {
+        "w" : 21,
+        "h" : 36
+      },
+      "duration" : 100
+    },
+    "torsoattack_deg_112 #attack 1.aseprite" : {
+      "frame" : {
+        "x" : 50,
+        "y" : 383,
+        "w" : 21,
+        "h" : 36
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 21,
+        "h" : 36
+      },
+      "sourceSize" : {
+        "w" : 21,
+        "h" : 36
+      },
+      "duration" : 100
+    },
+    "torsoattack_deg_135 #attack 1.aseprite" : {
+      "frame" : {
+        "x" : 2,
+        "y" : 207,
+        "w" : 33,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 33,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 33,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "torsoattack_deg_157 #attack 1.aseprite" : {
+      "frame" : {
+        "x" : 2,
+        "y" : 104,
+        "w" : 42,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 42,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 42,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsoattack_deg_180 #attack 1.aseprite" : {
+      "frame" : {
+        "x" : 51,
+        "y" : 2,
+        "w" : 47,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 47,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 47,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsoattack_deg_202 #attack 1.aseprite" : {
+      "frame" : {
+        "x" : 100,
+        "y" : 2,
+        "w" : 46,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 46,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 46,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "torsoattack_deg_225 #attack 1.aseprite" : {
+      "frame" : {
+        "x" : 148,
+        "y" : 2,
+        "w" : 39,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 39,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 39,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "torsoattack_deg_247 #attack 1.aseprite" : {
+      "frame" : {
+        "x" : 141,
+        "y" : 213,
+        "w" : 29,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 29,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 29,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "torsoattack_deg_270 #attack 1.aseprite" : {
+      "frame" : {
+        "x" : 153,
+        "y" : 350,
+        "w" : 20,
+        "h" : 34
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 20,
+        "h" : 34
+      },
+      "sourceSize" : {
+        "w" : 20,
+        "h" : 34
+      },
+      "duration" : 100
+    },
+    "torsoattack_deg_292 #attack 1.aseprite" : {
+      "frame" : {
+        "x" : 152,
+        "y" : 386,
+        "w" : 20,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 20,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 20,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "torsoattack_deg_315 #attack 1.aseprite" : {
+      "frame" : {
+        "x" : 172,
+        "y" : 175,
+        "w" : 33,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 33,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 33,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsoattack_deg_337 #attack 1.aseprite" : {
+      "frame" : {
+        "x" : 2,
+        "y" : 70,
+        "w" : 43,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 43,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 43,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "legrun_deg_000 #run 1.aseprite" : {
+      "frame" : {
+        "x" : 205,
+        "y" : 211,
+        "w" : 28,
+        "h" : 20
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 28,
+        "h" : 20
+      },
+      "sourceSize" : {
+        "w" : 28,
+        "h" : 20
+      },
+      "duration" : 100
+    },
+    "legrun_deg_000 #run 2.aseprite" : {
+      "frame" : {
+        "x" : 131,
+        "y" : 282,
+        "w" : 26,
+        "h" : 30
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 26,
+        "h" : 30
+      },
+      "sourceSize" : {
+        "w" : 26,
+        "h" : 30
+      },
+      "duration" : 100
+    },
+    "legrun_deg_000 #run 3.aseprite" : {
+      "frame" : {
+        "x" : 103,
+        "y" : 278,
+        "w" : 26,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 26,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 26,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "legrun_deg_000 #run 4.aseprite" : {
+      "frame" : {
+        "x" : 210,
+        "y" : 107,
+        "w" : 35,
+        "h" : 34
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 35,
+        "h" : 34
+      },
+      "sourceSize" : {
+        "w" : 35,
+        "h" : 34
+      },
+      "duration" : 100
+    },
+    "legrun_deg_000 #run 5.aseprite" : {
+      "frame" : {
+        "x" : 25,
+        "y" : 394,
+        "w" : 21,
+        "h" : 34
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 21,
+        "h" : 34
+      },
+      "sourceSize" : {
+        "w" : 21,
+        "h" : 34
+      },
+      "duration" : 100
+    },
+    "legrun_deg_045 #run 1.aseprite" : {
+      "frame" : {
+        "x" : 230,
+        "y" : 292,
+        "w" : 24,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 24,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 24,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "legrun_deg_045 #run 2.aseprite" : {
+      "frame" : {
+        "x" : 130,
+        "y" : 384,
+        "w" : 20,
+        "h" : 34
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 20,
+        "h" : 34
+      },
+      "sourceSize" : {
+        "w" : 20,
+        "h" : 34
+      },
+      "duration" : 100
+    },
+    "legrun_deg_045 #run 3.aseprite" : {
+      "frame" : {
+        "x" : 2,
+        "y" : 277,
+        "w" : 28,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 28,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 28,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "legrun_deg_045 #run 4.aseprite" : {
+      "frame" : {
+        "x" : 38,
+        "y" : 181,
+        "w" : 33,
+        "h" : 34
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 33,
+        "h" : 34
+      },
+      "sourceSize" : {
+        "w" : 33,
+        "h" : 34
+      },
+      "duration" : 100
+    },
+    "legrun_deg_045 #run 5.aseprite" : {
+      "frame" : {
+        "x" : 159,
+        "y" : 313,
+        "w" : 23,
+        "h" : 35
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 23,
+        "h" : 35
+      },
+      "sourceSize" : {
+        "w" : 23,
+        "h" : 35
+      },
+      "duration" : 100
+    },
+    "legrun_deg_090 #run 1.aseprite" : {
+      "frame" : {
+        "x" : 160,
+        "y" : 466,
+        "w" : 16,
+        "h" : 34
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 16,
+        "h" : 34
+      },
+      "sourceSize" : {
+        "w" : 16,
+        "h" : 34
+      },
+      "duration" : 100
+    },
+    "legrun_deg_090 #run 2.aseprite" : {
+      "frame" : {
+        "x" : 238,
+        "y" : 395,
+        "w" : 16,
+        "h" : 35
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 16,
+        "h" : 35
+      },
+      "sourceSize" : {
+        "w" : 16,
+        "h" : 35
+      },
+      "duration" : 100
+    },
+    "legrun_deg_090 #run 3.aseprite" : {
+      "frame" : {
+        "x" : 195,
+        "y" : 414,
+        "w" : 17,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 17,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 17,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "legrun_deg_090 #run 4.aseprite" : {
+      "frame" : {
+        "x" : 214,
+        "y" : 431,
+        "w" : 17,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 17,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 17,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "legrun_deg_090 #run 5.aseprite" : {
+      "frame" : {
+        "x" : 86,
+        "y" : 421,
+        "w" : 17,
+        "h" : 35
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 17,
+        "h" : 35
+      },
+      "sourceSize" : {
+        "w" : 17,
+        "h" : 35
+      },
+      "duration" : 100
+    },
+    "legrun_deg_135 #run 1.aseprite" : {
+      "frame" : {
+        "x" : 76,
+        "y" : 171,
+        "w" : 33,
+        "h" : 35
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 33,
+        "h" : 35
+      },
+      "sourceSize" : {
+        "w" : 33,
+        "h" : 35
+      },
+      "duration" : 100
+    },
+    "legrun_deg_135 #run 2.aseprite" : {
+      "frame" : {
+        "x" : 172,
+        "y" : 247,
+        "w" : 27,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 27,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 27,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "legrun_deg_135 #run 3.aseprite" : {
+      "frame" : {
+        "x" : 2,
+        "y" : 425,
+        "w" : 21,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 21,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 21,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "legrun_deg_135 #run 4.aseprite" : {
+      "frame" : {
+        "x" : 60,
+        "y" : 316,
+        "w" : 25,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 25,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 25,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "legrun_deg_135 #run 5.aseprite" : {
+      "frame" : {
+        "x" : 121,
+        "y" : 314,
+        "w" : 23,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 23,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 23,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "legrun_deg_180 #run 1.aseprite" : {
+      "frame" : {
+        "x" : 40,
+        "y" : 144,
+        "w" : 34,
+        "h" : 35
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 34,
+        "h" : 35
+      },
+      "sourceSize" : {
+        "w" : 34,
+        "h" : 35
+      },
+      "duration" : 100
+    },
+    "legrun_deg_180 #run 2.aseprite" : {
+      "frame" : {
+        "x" : 94,
+        "y" : 313,
+        "w" : 25,
+        "h" : 34
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 25,
+        "h" : 34
+      },
+      "sourceSize" : {
+        "w" : 25,
+        "h" : 34
+      },
+      "duration" : 100
+    },
+    "legrun_deg_180 #run 3.aseprite" : {
+      "frame" : {
+        "x" : 140,
+        "y" : 248,
+        "w" : 27,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 27,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 27,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "legrun_deg_180 #run 4.aseprite" : {
+      "frame" : {
+        "x" : 172,
+        "y" : 105,
+        "w" : 36,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 36,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 36,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "legrun_deg_180 #run 5.aseprite" : {
+      "frame" : {
+        "x" : 56,
+        "y" : 350,
+        "w" : 22,
+        "h" : 31
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 22,
+        "h" : 31
+      },
+      "sourceSize" : {
+        "w" : 22,
+        "h" : 31
+      },
+      "duration" : 100
+    },
+    "legrun_deg_225 #run 1.aseprite" : {
+      "frame" : {
+        "x" : 146,
+        "y" : 174,
+        "w" : 24,
+        "h" : 37
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 24,
+        "h" : 37
+      },
+      "sourceSize" : {
+        "w" : 24,
+        "h" : 37
+      },
+      "duration" : 100
+    },
+    "legrun_deg_225 #run 2.aseprite" : {
+      "frame" : {
+        "x" : 197,
+        "y" : 380,
+        "w" : 20,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 20,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 20,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "legrun_deg_225 #run 3.aseprite" : {
+      "frame" : {
+        "x" : 32,
+        "y" : 289,
+        "w" : 26,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 26,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 26,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "legrun_deg_225 #run 4.aseprite" : {
+      "frame" : {
+        "x" : 37,
+        "y" : 217,
+        "w" : 32,
+        "h" : 34
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 32,
+        "h" : 34
+      },
+      "sourceSize" : {
+        "w" : 32,
+        "h" : 34
+      },
+      "duration" : 100
+    },
+    "legrun_deg_225 #run 5.aseprite" : {
+      "frame" : {
+        "x" : 30,
+        "y" : 323,
+        "w" : 24,
+        "h" : 29
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 24,
+        "h" : 29
+      },
+      "sourceSize" : {
+        "w" : 24,
+        "h" : 29
+      },
+      "duration" : 100
+    },
+    "legrun_deg_270 #run 1.aseprite" : {
+      "frame" : {
+        "x" : 49,
+        "y" : 36,
+        "w" : 44,
+        "h" : 73
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 44,
+        "h" : 73
+      },
+      "sourceSize" : {
+        "w" : 44,
+        "h" : 73
+      },
+      "duration" : 100
+    },
+    "legrun_deg_270 #run 2.aseprite" : {
+      "frame" : {
+        "x" : 214,
+        "y" : 466,
+        "w" : 16,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 16,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 16,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "legrun_deg_270 #run 3.aseprite" : {
+      "frame" : {
+        "x" : 196,
+        "y" : 449,
+        "w" : 16,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 16,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 16,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "legrun_deg_270 #run 4.aseprite" : {
+      "frame" : {
+        "x" : 48,
+        "y" : 421,
+        "w" : 17,
+        "h" : 36
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 17,
+        "h" : 36
+      },
+      "sourceSize" : {
+        "w" : 17,
+        "h" : 36
+      },
+      "duration" : 100
+    },
+    "legrun_deg_270 #run 5.aseprite" : {
+      "frame" : {
+        "x" : 25,
+        "y" : 430,
+        "w" : 16,
+        "h" : 27
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 16,
+        "h" : 27
+      },
+      "sourceSize" : {
+        "w" : 16,
+        "h" : 27
+      },
+      "duration" : 100
+    },
+    "legrun_deg_315 #run 1.aseprite" : {
+      "frame" : {
+        "x" : 2,
+        "y" : 242,
+        "w" : 32,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 32,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 32,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "legrun_deg_315 #run 2.aseprite" : {
+      "frame" : {
+        "x" : 169,
+        "y" : 281,
+        "w" : 27,
+        "h" : 30
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 27,
+        "h" : 30
+      },
+      "sourceSize" : {
+        "w" : 27,
+        "h" : 30
+      },
+      "duration" : 100
+    },
+    "legrun_deg_315 #run 3.aseprite" : {
+      "frame" : {
+        "x" : 175,
+        "y" : 377,
+        "w" : 20,
+        "h" : 34
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 20,
+        "h" : 34
+      },
+      "sourceSize" : {
+        "w" : 20,
+        "h" : 34
+      },
+      "duration" : 100
+    },
+    "legrun_deg_315 #run 4.aseprite" : {
+      "frame" : {
+        "x" : 226,
+        "y" : 363,
+        "w" : 23,
+        "h" : 30
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 23,
+        "h" : 30
+      },
+      "sourceSize" : {
+        "w" : 23,
+        "h" : 30
+      },
+      "duration" : 100
+    },
+    "legrun_deg_315 #run 5.aseprite" : {
+      "frame" : {
+        "x" : 229,
+        "y" : 2,
+        "w" : 25,
+        "h" : 37
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 25,
+        "h" : 37
+      },
+      "sourceSize" : {
+        "w" : 25,
+        "h" : 37
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_000 #run 1.aseprite" : {
+      "frame" : {
+        "x" : 174,
+        "y" : 413,
+        "w" : 19,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 19,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 19,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_000 #run 2.aseprite" : {
+      "frame" : {
+        "x" : 233,
+        "y" : 432,
+        "w" : 17,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 17,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 17,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_000 #run 3.aseprite" : {
+      "frame" : {
+        "x" : 130,
+        "y" : 349,
+        "w" : 21,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 21,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 21,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_000 #run 4.aseprite" : {
+      "frame" : {
+        "x" : 66,
+        "y" : 281,
+        "w" : 26,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 26,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 26,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_000 #run 5.aseprite" : {
+      "frame" : {
+        "x" : 140,
+        "y" : 421,
+        "w" : 18,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 18,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 18,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_045 #run 1.aseprite" : {
+      "frame" : {
+        "x" : 107,
+        "y" : 209,
+        "w" : 32,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 32,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 32,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_045 #run 2.aseprite" : {
+      "frame" : {
+        "x" : 201,
+        "y" : 272,
+        "w" : 27,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 27,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 27,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_045 #run 3.aseprite" : {
+      "frame" : {
+        "x" : 73,
+        "y" : 387,
+        "w" : 21,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 21,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 21,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_045 #run 4.aseprite" : {
+      "frame" : {
+        "x" : 119,
+        "y" : 420,
+        "w" : 19,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 19,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 19,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_045 #run 5.aseprite" : {
+      "frame" : {
+        "x" : 184,
+        "y" : 343,
+        "w" : 23,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 23,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 23,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_090 #run 1.aseprite" : {
+      "frame" : {
+        "x" : 95,
+        "y" : 71,
+        "w" : 38,
+        "h" : 31
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 38,
+        "h" : 31
+      },
+      "sourceSize" : {
+        "w" : 38,
+        "h" : 31
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_090 #run 2.aseprite" : {
+      "frame" : {
+        "x" : 213,
+        "y" : 74,
+        "w" : 37,
+        "h" : 31
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 37,
+        "h" : 31
+      },
+      "sourceSize" : {
+        "w" : 37,
+        "h" : 31
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_090 #run 3.aseprite" : {
+      "frame" : {
+        "x" : 85,
+        "y" : 138,
+        "w" : 35,
+        "h" : 31
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 35,
+        "h" : 31
+      },
+      "sourceSize" : {
+        "w" : 35,
+        "h" : 31
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_090 #run 4.aseprite" : {
+      "frame" : {
+        "x" : 207,
+        "y" : 177,
+        "w" : 32,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 32,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 32,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_090 #run 5.aseprite" : {
+      "frame" : {
+        "x" : 46,
+        "y" : 111,
+        "w" : 37,
+        "h" : 31
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 37,
+        "h" : 31
+      },
+      "sourceSize" : {
+        "w" : 37,
+        "h" : 31
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_135 #run 1.aseprite" : {
+      "frame" : {
+        "x" : 198,
+        "y" : 306,
+        "w" : 26,
+        "h" : 35
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 26,
+        "h" : 35
+      },
+      "sourceSize" : {
+        "w" : 26,
+        "h" : 35
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_135 #run 2.aseprite" : {
+      "frame" : {
+        "x" : 107,
+        "y" : 243,
+        "w" : 31,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 31,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 31,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_135 #run 3.aseprite" : {
+      "frame" : {
+        "x" : 135,
+        "y" : 71,
+        "w" : 37,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 37,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 37,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_135 #run 4.aseprite" : {
+      "frame" : {
+        "x" : 95,
+        "y" : 37,
+        "w" : 38,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 38,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 38,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_135 #run 5.aseprite" : {
+      "frame" : {
+        "x" : 2,
+        "y" : 173,
+        "w" : 34,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 34,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 34,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_180 #run 1.aseprite" : {
+      "frame" : {
+        "x" : 235,
+        "y" : 211,
+        "w" : 19,
+        "h" : 39
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 19,
+        "h" : 39
+      },
+      "sourceSize" : {
+        "w" : 19,
+        "h" : 39
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_180 #run 2.aseprite" : {
+      "frame" : {
+        "x" : 2,
+        "y" : 460,
+        "w" : 17,
+        "h" : 40
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 17,
+        "h" : 40
+      },
+      "sourceSize" : {
+        "w" : 17,
+        "h" : 40
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_180 #run 3.aseprite" : {
+      "frame" : {
+        "x" : 87,
+        "y" : 349,
+        "w" : 22,
+        "h" : 36
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 22,
+        "h" : 36
+      },
+      "sourceSize" : {
+        "w" : 22,
+        "h" : 36
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_180 #run 4.aseprite" : {
+      "frame" : {
+        "x" : 226,
+        "y" : 326,
+        "w" : 26,
+        "h" : 35
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 26,
+        "h" : 35
+      },
+      "sourceSize" : {
+        "w" : 26,
+        "h" : 35
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_180 #run 5.aseprite" : {
+      "frame" : {
+        "x" : 41,
+        "y" : 459,
+        "w" : 18,
+        "h" : 37
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 18,
+        "h" : 37
+      },
+      "sourceSize" : {
+        "w" : 18,
+        "h" : 37
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_225 #run 1.aseprite" : {
+      "frame" : {
+        "x" : 73,
+        "y" : 208,
+        "w" : 32,
+        "h" : 36
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 32,
+        "h" : 36
+      },
+      "sourceSize" : {
+        "w" : 32,
+        "h" : 36
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_225 #run 2.aseprite" : {
+      "frame" : {
+        "x" : 205,
+        "y" : 233,
+        "w" : 27,
+        "h" : 37
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 27,
+        "h" : 37
+      },
+      "sourceSize" : {
+        "w" : 27,
+        "h" : 37
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_225 #run 3.aseprite" : {
+      "frame" : {
+        "x" : 234,
+        "y" : 252,
+        "w" : 20,
+        "h" : 38
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 20,
+        "h" : 38
+      },
+      "sourceSize" : {
+        "w" : 20,
+        "h" : 38
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_225 #run 4.aseprite" : {
+      "frame" : {
+        "x" : 21,
+        "y" : 460,
+        "w" : 18,
+        "h" : 38
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 18,
+        "h" : 38
+      },
+      "sourceSize" : {
+        "w" : 18,
+        "h" : 38
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_225 #run 5.aseprite" : {
+      "frame" : {
+        "x" : 27,
+        "y" : 354,
+        "w" : 21,
+        "h" : 38
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 21,
+        "h" : 38
+      },
+      "sourceSize" : {
+        "w" : 21,
+        "h" : 38
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_270 #run 1.aseprite" : {
+      "frame" : {
+        "x" : 135,
+        "y" : 37,
+        "w" : 38,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 38,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 38,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_270 #run 2.aseprite" : {
+      "frame" : {
+        "x" : 189,
+        "y" : 2,
+        "w" : 38,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 38,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 38,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_270 #run 3.aseprite" : {
+      "frame" : {
+        "x" : 172,
+        "y" : 139,
+        "w" : 35,
+        "h" : 34
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 35,
+        "h" : 34
+      },
+      "sourceSize" : {
+        "w" : 35,
+        "h" : 34
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_270 #run 4.aseprite" : {
+      "frame" : {
+        "x" : 172,
+        "y" : 209,
+        "w" : 31,
+        "h" : 36
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 31,
+        "h" : 36
+      },
+      "sourceSize" : {
+        "w" : 31,
+        "h" : 36
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_270 #run 5.aseprite" : {
+      "frame" : {
+        "x" : 2,
+        "y" : 138,
+        "w" : 36,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 36,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 36,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_315 #run 1.aseprite" : {
+      "frame" : {
+        "x" : 2,
+        "y" : 312,
+        "w" : 26,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 26,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 26,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_315 #run 2.aseprite" : {
+      "frame" : {
+        "x" : 71,
+        "y" : 246,
+        "w" : 30,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 30,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 30,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_315 #run 3.aseprite" : {
+      "frame" : {
+        "x" : 134,
+        "y" : 105,
+        "w" : 36,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 36,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 36,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_315 #run 4.aseprite" : {
+      "frame" : {
+        "x" : 175,
+        "y" : 37,
+        "w" : 38,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 38,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 38,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsorun_deg_315 #run 5.aseprite" : {
+      "frame" : {
+        "x" : 111,
+        "y" : 174,
+        "w" : 33,
+        "h" : 33
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 33,
+        "h" : 33
+      },
+      "sourceSize" : {
+        "w" : 33,
+        "h" : 33
+      },
+      "duration" : 100
+    },
+    "legstand_deg_000 #stand 1.aseprite" : {
+      "frame" : {
+        "x" : 209,
+        "y" : 343,
+        "w" : 15,
+        "h" : 35
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 15,
+        "h" : 35
+      },
+      "sourceSize" : {
+        "w" : 15,
+        "h" : 35
+      },
+      "duration" : 100
+    },
+    "legstand_deg_045 #stand 1.aseprite" : {
+      "frame" : {
+        "x" : 219,
+        "y" : 395,
+        "w" : 17,
+        "h" : 34
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 17,
+        "h" : 34
+      },
+      "sourceSize" : {
+        "w" : 17,
+        "h" : 34
+      },
+      "duration" : 100
+    },
+    "legstand_deg_090 #stand 1.aseprite" : {
+      "frame" : {
+        "x" : 125,
+        "y" : 466,
+        "w" : 16,
+        "h" : 35
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 16,
+        "h" : 35
+      },
+      "sourceSize" : {
+        "w" : 16,
+        "h" : 35
+      },
+      "duration" : 100
+    },
+    "legstand_deg_135 #stand 1.aseprite" : {
+      "frame" : {
+        "x" : 111,
+        "y" : 350,
+        "w" : 17,
+        "h" : 35
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 17,
+        "h" : 35
+      },
+      "sourceSize" : {
+        "w" : 17,
+        "h" : 35
+      },
+      "duration" : 100
+    },
+    "legstand_deg_180 #stand 1.aseprite" : {
+      "frame" : {
+        "x" : 143,
+        "y" : 466,
+        "w" : 15,
+        "h" : 35
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 15,
+        "h" : 35
+      },
+      "sourceSize" : {
+        "w" : 15,
+        "h" : 35
+      },
+      "duration" : 100
+    },
+    "legstand_deg_225 #stand 1.aseprite" : {
+      "frame" : {
+        "x" : 67,
+        "y" : 421,
+        "w" : 17,
+        "h" : 36
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 17,
+        "h" : 36
+      },
+      "sourceSize" : {
+        "w" : 17,
+        "h" : 36
+      },
+      "duration" : 100
+    },
+    "legstand_deg_270 #stand 1.aseprite" : {
+      "frame" : {
+        "x" : 178,
+        "y" : 466,
+        "w" : 16,
+        "h" : 34
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 16,
+        "h" : 34
+      },
+      "sourceSize" : {
+        "w" : 16,
+        "h" : 34
+      },
+      "duration" : 100
+    },
+    "legstand_deg_315 #stand 1.aseprite" : {
+      "frame" : {
+        "x" : 81,
+        "y" : 459,
+        "w" : 17,
+        "h" : 36
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 17,
+        "h" : 36
+      },
+      "sourceSize" : {
+        "w" : 17,
+        "h" : 36
+      },
+      "duration" : 100
+    },
+    "torsostand_deg_000 #stand 1.aseprite" : {
+      "frame" : {
+        "x" : 105,
+        "y" : 454,
+        "w" : 18,
+        "h" : 31
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 18,
+        "h" : 31
+      },
+      "sourceSize" : {
+        "w" : 18,
+        "h" : 31
+      },
+      "duration" : 100
+    },
+    "torsostand_deg_045 #stand 1.aseprite" : {
+      "frame" : {
+        "x" : 96,
+        "y" : 387,
+        "w" : 21,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 21,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 21,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsostand_deg_090 #stand 1.aseprite" : {
+      "frame" : {
+        "x" : 95,
+        "y" : 104,
+        "w" : 37,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 37,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 37,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsostand_deg_135 #stand 1.aseprite" : {
+      "frame" : {
+        "x" : 209,
+        "y" : 143,
+        "w" : 35,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 35,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 35,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsostand_deg_180 #stand 1.aseprite" : {
+      "frame" : {
+        "x" : 61,
+        "y" : 459,
+        "w" : 18,
+        "h" : 37
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 18,
+        "h" : 37
+      },
+      "sourceSize" : {
+        "w" : 18,
+        "h" : 37
+      },
+      "duration" : 100
+    },
+    "torsostand_deg_225 #stand 1.aseprite" : {
+      "frame" : {
+        "x" : 2,
+        "y" : 346,
+        "w" : 23,
+        "h" : 39
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 23,
+        "h" : 39
+      },
+      "sourceSize" : {
+        "w" : 23,
+        "h" : 39
+      },
+      "duration" : 100
+    },
+    "torsostand_deg_270 #stand 1.aseprite" : {
+      "frame" : {
+        "x" : 174,
+        "y" : 71,
+        "w" : 37,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 37,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 37,
+        "h" : 32
+      },
+      "duration" : 100
+    },
+    "torsostand_deg_315 #stand 1.aseprite" : {
+      "frame" : {
+        "x" : 122,
+        "y" : 140,
+        "w" : 34,
+        "h" : 32
+      },
+      "pivot" : {
+        "x" : 0.5,
+        "y" : 0.5
+      },
+      "rotated" : false,
+      "trimmed" : false,
+      "spriteSourceSize" : {
+        "x" : 0,
+        "y" : 0,
+        "w" : 34,
+        "h" : 32
+      },
+      "sourceSize" : {
+        "w" : 34,
+        "h" : 32
+      },
+      "duration" : 100
+    }
+  },
+  "meta" : {
+    "app" : "SpriteSheetUtility",
+    "version" : "1.0.0-x64",
+    "image" : "rept_troop.png",
+    "format" : "RGBA4444",
+    "size" : {
+      "w" : 256,
+      "h" : 512
+    },
+    "scale" : 1,
+    "frameTags" : [ {
+      "name" : "torsoattack_deg_000",
+      "from" : 0,
+      "to" : 0,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsoattack_deg_022",
+      "from" : 1,
+      "to" : 1,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsoattack_deg_045",
+      "from" : 2,
+      "to" : 2,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsoattack_deg_067",
+      "from" : 3,
+      "to" : 3,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsoattack_deg_090",
+      "from" : 4,
+      "to" : 4,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsoattack_deg_112",
+      "from" : 5,
+      "to" : 5,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsoattack_deg_135",
+      "from" : 6,
+      "to" : 6,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsoattack_deg_157",
+      "from" : 7,
+      "to" : 7,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsoattack_deg_180",
+      "from" : 8,
+      "to" : 8,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsoattack_deg_202",
+      "from" : 9,
+      "to" : 9,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsoattack_deg_225",
+      "from" : 10,
+      "to" : 10,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsoattack_deg_247",
+      "from" : 11,
+      "to" : 11,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsoattack_deg_270",
+      "from" : 12,
+      "to" : 12,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsoattack_deg_292",
+      "from" : 13,
+      "to" : 13,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsoattack_deg_315",
+      "from" : 14,
+      "to" : 14,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsoattack_deg_337",
+      "from" : 15,
+      "to" : 15,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "legrun_deg_000",
+      "from" : 16,
+      "to" : 20,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "legrun_deg_045",
+      "from" : 21,
+      "to" : 25,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "legrun_deg_090",
+      "from" : 26,
+      "to" : 30,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "legrun_deg_135",
+      "from" : 31,
+      "to" : 35,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "legrun_deg_180",
+      "from" : 36,
+      "to" : 40,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "legrun_deg_225",
+      "from" : 41,
+      "to" : 45,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "legrun_deg_270",
+      "from" : 46,
+      "to" : 50,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "legrun_deg_315",
+      "from" : 51,
+      "to" : 55,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsorun_deg_000",
+      "from" : 56,
+      "to" : 60,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsorun_deg_045",
+      "from" : 61,
+      "to" : 65,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsorun_deg_090",
+      "from" : 66,
+      "to" : 70,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsorun_deg_135",
+      "from" : 71,
+      "to" : 75,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsorun_deg_180",
+      "from" : 76,
+      "to" : 80,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsorun_deg_225",
+      "from" : 81,
+      "to" : 85,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsorun_deg_270",
+      "from" : 86,
+      "to" : 90,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsorun_deg_315",
+      "from" : 91,
+      "to" : 95,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "legstand_deg_000",
+      "from" : 96,
+      "to" : 96,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "legstand_deg_045",
+      "from" : 97,
+      "to" : 97,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "legstand_deg_090",
+      "from" : 98,
+      "to" : 98,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "legstand_deg_135",
+      "from" : 99,
+      "to" : 99,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "legstand_deg_180",
+      "from" : 100,
+      "to" : 100,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "legstand_deg_225",
+      "from" : 101,
+      "to" : 101,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "legstand_deg_270",
+      "from" : 102,
+      "to" : 102,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "legstand_deg_315",
+      "from" : 103,
+      "to" : 103,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsostand_deg_000",
+      "from" : 104,
+      "to" : 104,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsostand_deg_045",
+      "from" : 105,
+      "to" : 105,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsostand_deg_090",
+      "from" : 106,
+      "to" : 106,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsostand_deg_135",
+      "from" : 107,
+      "to" : 107,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsostand_deg_180",
+      "from" : 108,
+      "to" : 108,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsostand_deg_225",
+      "from" : 109,
+      "to" : 109,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsostand_deg_270",
+      "from" : 110,
+      "to" : 110,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    }, {
+      "name" : "torsostand_deg_315",
+      "from" : 111,
+      "to" : 110,
+      "direction" : "forward",
+      "color" : "#000000ff"
+    } ],
+    "layers" : [ {
+      "name" : "",
+      "opacity" : 255,
+      "blendMode" : "normal"
+    } ],
+    "slices" : [ ]
+  }
+}
